@@ -13,6 +13,7 @@ icon.filename = %(source.dir)s/icon.png
 android.permissions =
 android.api = 35
 android.minapi = 24
+p4a.branch = develop
 android.archs = arm64-v8a
 android.private_storage = True
 android.accept_sdk_license = True
